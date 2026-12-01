@@ -1,8 +1,10 @@
+
 [build]
   command = "npm run build"
   publish = "dist"
 
 [[redirects]]
   from = "/*"
-  to = "/index.html"
-  status = 200
+  to = "https://portfolio-website-wine-xi-33.vercel.app/:splat"
+  status = 301
+  force = true
